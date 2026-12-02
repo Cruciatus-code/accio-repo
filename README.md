@@ -34,8 +34,8 @@ This repo does the same for GitHub issues: point it at a **label**, and every ma
 ## 🧪 Setup
 
 ```bash
-git clone https://github.com/Cruciatus-code/acciorepo.git
-cd acciorepo
+git clone https://github.com/Cruciatus-code/accio-repo.git
+cd accio-repo
 
 python3 -m venv venv
 source venv/bin/activate
@@ -96,7 +96,7 @@ Produces `github_issues.xlsx`:
 ## 📁 Repo layout
 
 ```
-acciorepo/
+accio-repo/
 ├── accio_issues.py                # single-repo summoning
 ├── accio_issues_across_repos.py   # cross-repo summoning + Excel export
 ├── requirements.txt
