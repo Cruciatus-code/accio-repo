@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Accio Repo ⚡
+# Accio Repo
 
 ### *"Accio, Issues!"* — summon your GitHub issues with a flick of the wand 🪄
 
